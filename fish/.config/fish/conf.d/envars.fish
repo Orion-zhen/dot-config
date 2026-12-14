@@ -9,6 +9,9 @@ set -gx XMODIFIERS "@im=fcitx"
 
 # no_proxy 设置
 set -gx no_proxy "localhost,127.0.0.1"
+if test (uname) = Darwin
+    __sync_macos_proxy
+end
 
 if test -d /opt/cuda
     set -gx CUDA_HOME /opt/cuda
