@@ -49,6 +49,16 @@ window-rule {
     }
 }
 
+// zen 丑陋的设置页
+window-rule {
+    match app-id="zen" title="Settings"
+    match title="Little Zen$"
+    match title="Zen 小窗$"
+
+    open-floating true
+    open-focused true
+}
+
 // 欧派 desktop 默认宽度 75%
 window-rule {
     match app-id="opi-desktop"
