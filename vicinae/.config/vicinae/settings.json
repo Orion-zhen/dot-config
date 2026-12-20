@@ -19,6 +19,7 @@
    "keybinding": "default",
    "search_files_in_root": false,
    "font": {
+      "rendering": "native",
       "normal": {
          "family": "LXGWWenKai Nerd Font",
          "size": 12
