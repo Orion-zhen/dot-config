@@ -28,6 +28,8 @@
 !/systemd/.config/systemd/user/
 /systemd/.config/systemd/user/*
 !/systemd/.config/systemd/user/*.service
+!/systemd/.config/systemd/user/xdg-desktop-portal.service.d/
+!/systemd/.config/systemd/user/xdg-desktop-portal.service.d/*
 
 # Generated theme files.
 **/*dank*
